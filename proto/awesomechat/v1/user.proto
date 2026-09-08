@@ -1,0 +1,122 @@
+syntax = "proto3";
+
+package awesomechat.v1;
+
+import "awesomechat/v1/types.proto";
+import "buf/validate/validate.proto";
+import "google/api/annotations.proto";
+import "google/api/field_behavior.proto";
+
+option go_package = "github.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1";
+
+service UserService {
+  rpc Register(RegisterRequest) returns (RegisterResponse) {
+    option (google.api.http) = {
+      post: "/v1/auth/register"
+      body: "*"
+    };
+  }
+
+  rpc Login(LoginRequest) returns (LoginResponse) {
+    option (google.api.http) = {
+      post: "/v1/auth/login"
+      body: "*"
+    };
+  }
+
+  rpc Logout(LogoutRequest) returns (LogoutResponse) {
+    option (google.api.http) = {post: "/v1/auth/logout"};
+  }
+
+  rpc GetCurrentUser(GetCurrentUserRequest) returns (GetCurrentUserResponse) {
+    option (google.api.http) = {get: "/v1/auth/me"};
+  }
+
+  rpc ListUsers(ListUsersRequest) returns (ListUsersResponse) {
+    option (google.api.http) = {get: "/v1/users"};
+  }
+
+  rpc ListUserChatIds(ListUserChatIdsRequest) returns (ListUserChatIdsResponse);
+}
+
+message RegisterRequest {
+  string username = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      min_len: 3
+      max_len: 32
+      pattern: "^[a-zA-Z0-9_]+$"
+    }
+  ];
+  string email = 2 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      email: true
+      max_len: 254
+    }
+  ];
+  string password = 3 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      min_len: 8
+      max_bytes: 72
+    }
+  ];
+}
+
+message RegisterResponse {
+  string user_id = 1 [(google.api.field_behavior) = REQUIRED];
+}
+
+message LoginRequest {
+  string email = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      email: true
+      max_len: 254
+    }
+  ];
+  string password = 2 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      min_len: 1
+      max_bytes: 72
+    }
+  ];
+}
+
+message LoginResponse {
+  string user_id = 1 [(google.api.field_behavior) = REQUIRED];
+  string username = 2 [(google.api.field_behavior) = REQUIRED];
+  string token = 3 [(google.api.field_behavior) = REQUIRED];
+}
+
+message LogoutRequest {}
+
+message LogoutResponse {}
+
+message GetCurrentUserRequest {}
+
+message GetCurrentUserResponse {
+  User user = 1 [(google.api.field_behavior) = REQUIRED];
+}
+
+message ListUsersRequest {
+  PageRequest page = 1;
+}
+
+message ListUsersResponse {
+  repeated User users = 1 [(google.api.field_behavior) = REQUIRED];
+  PageResponse page = 2 [(google.api.field_behavior) = REQUIRED];
+}
+
+message ListUserChatIdsRequest {
+  string user_id = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+}
+
+message ListUserChatIdsResponse {
+  repeated string chat_ids = 1 [(google.api.field_behavior) = REQUIRED];
+}

@@ -1,0 +1,73 @@
+syntax = "proto3";
+
+package awesomechat.v1;
+
+import "buf/validate/validate.proto";
+import "google/api/field_behavior.proto";
+import "google/protobuf/timestamp.proto";
+
+option go_package = "github.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1";
+
+enum MessageType {
+  MESSAGE_TYPE_UNSPECIFIED = 0;
+  MESSAGE_TYPE_TEXT = 1;
+  MESSAGE_TYPE_VOICE = 2;
+  MESSAGE_TYPE_VIDEO = 3;
+  MESSAGE_TYPE_FILE = 4;
+}
+
+message User {
+  string user_id = 1 [(google.api.field_behavior) = REQUIRED];
+  string username = 2 [(google.api.field_behavior) = REQUIRED];
+  string email = 3 [(google.api.field_behavior) = REQUIRED];
+  google.protobuf.Timestamp created_at = 4 [(google.api.field_behavior) = REQUIRED];
+}
+
+message Participant {
+  string user_id = 1 [(google.api.field_behavior) = REQUIRED];
+  string username = 2 [(google.api.field_behavior) = REQUIRED];
+  string avatar_url = 3;
+}
+
+message Voice {
+  string object_key = 1 [(google.api.field_behavior) = REQUIRED];
+  int32 duration_seconds = 2 [(google.api.field_behavior) = REQUIRED];
+  bytes waveform = 3;
+}
+
+message Message {
+  int64 message_id = 1 [(google.api.field_behavior) = REQUIRED];
+  string chat_id = 2 [(google.api.field_behavior) = REQUIRED];
+  string sender_id = 3 [(google.api.field_behavior) = REQUIRED];
+  MessageType type = 4 [(google.api.field_behavior) = REQUIRED];
+  string content = 5;
+  Voice voice = 6;
+  bool is_edited = 7 [(google.api.field_behavior) = REQUIRED];
+  google.protobuf.Timestamp created_at = 8 [(google.api.field_behavior) = REQUIRED];
+}
+
+message ChatPreview {
+  string chat_id = 1 [(google.api.field_behavior) = REQUIRED];
+  string name = 2 [(google.api.field_behavior) = REQUIRED];
+  Message last_message = 3;
+  int32 unread_count = 4 [(google.api.field_behavior) = REQUIRED];
+  string avatar_url = 5;
+  repeated Participant participants = 6 [(google.api.field_behavior) = REQUIRED];
+}
+
+message PageRequest {
+  int32 limit = 1 [(buf.validate.field) = {
+    int32: {
+      gte: 1
+      lte: 100
+    }
+    ignore: IGNORE_IF_ZERO_VALUE
+  }];
+  int64 cursor = 2 [(buf.validate.field).int64.gte = 0];
+}
+
+message PageResponse {
+  int32 count = 1 [(google.api.field_behavior) = REQUIRED];
+  int64 next_cursor = 2 [(google.api.field_behavior) = REQUIRED];
+  bool has_more = 3 [(google.api.field_behavior) = REQUIRED];
+}

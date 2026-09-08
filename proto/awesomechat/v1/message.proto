@@ -1,0 +1,139 @@
+syntax = "proto3";
+
+package awesomechat.v1;
+
+import "awesomechat/v1/types.proto";
+import "buf/validate/validate.proto";
+import "google/api/annotations.proto";
+import "google/api/field_behavior.proto";
+import "google/protobuf/timestamp.proto";
+
+option go_package = "github.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1";
+
+service MessageService {
+  rpc SendMessage(SendMessageRequest) returns (SendMessageResponse) {
+    option (google.api.http) = {
+      post: "/v1/chats/{chat_id}/messages"
+      body: "*"
+    };
+  }
+
+  rpc ListMessages(ListMessagesRequest) returns (ListMessagesResponse) {
+    option (google.api.http) = {get: "/v1/chats/{chat_id}/messages"};
+  }
+
+  rpc CreateVoiceUpload(CreateVoiceUploadRequest) returns (CreateVoiceUploadResponse) {
+    option (google.api.http) = {
+      post: "/v1/chats/{chat_id}/voice-uploads"
+      body: "*"
+    };
+  }
+
+  rpc SendVoiceMessage(SendVoiceMessageRequest) returns (SendVoiceMessageResponse) {
+    option (google.api.http) = {
+      post: "/v1/chats/{chat_id}/voice-messages"
+      body: "*"
+    };
+  }
+}
+
+message SendMessageRequest {
+  string chat_id = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+  string content = 2 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      min_len: 1
+      max_len: 4096
+    }
+  ];
+  string idempotency_key = 3 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+}
+
+message SendMessageResponse {
+  Message message = 1 [(google.api.field_behavior) = REQUIRED];
+}
+
+message ListMessagesRequest {
+  string chat_id = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+  PageRequest page = 2;
+}
+
+message ListMessagesResponse {
+  repeated Message messages = 1 [(google.api.field_behavior) = REQUIRED];
+  PageResponse page = 2 [(google.api.field_behavior) = REQUIRED];
+}
+
+message CreateVoiceUploadRequest {
+  string chat_id = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+  string content_type = 2 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      in: [
+        "audio/wav",
+        "audio/webm",
+        "audio/ogg",
+        "audio/mpeg"
+      ]
+    }
+  ];
+  int64 size_bytes = 3 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).int64 = {
+      gt: 0
+      lte: 10485760
+    }
+  ];
+}
+
+message CreateVoiceUploadResponse {
+  string object_key = 1 [(google.api.field_behavior) = REQUIRED];
+  string upload_url = 2 [(google.api.field_behavior) = REQUIRED];
+  google.protobuf.Timestamp expires_at = 3 [(google.api.field_behavior) = REQUIRED];
+}
+
+message SendVoiceMessageRequest {
+  string chat_id = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+  string object_key = 2 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string = {
+      min_len: 1
+      max_len: 512
+      pattern: "^[A-Za-z0-9!_.*'()/-]+$"
+    },
+    (buf.validate.field).cel = {
+      id: "object_key.no_traversal"
+      message: "object_key must not contain '..'"
+      expression: "!this.contains('..')"
+    }
+  ];
+  int32 duration_seconds = 3 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).int32 = {
+      gt: 0
+      lte: 300
+    }
+  ];
+  string idempotency_key = 4 [
+    (google.api.field_behavior) = REQUIRED,
+    (buf.validate.field).string.uuid = true
+  ];
+}
+
+message SendVoiceMessageResponse {
+  Message message = 1 [(google.api.field_behavior) = REQUIRED];
+}

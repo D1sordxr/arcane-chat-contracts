@@ -1,0 +1,56 @@
+name: buf
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: bufbuild/buf-setup-action@v1
+        with:
+          version: 1.58.0
+      - run: buf lint
+      - run: buf build
+
+  breaking:
+    # Only meaningful against an existing main, so it is skipped on main itself.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: bufbuild/buf-setup-action@v1
+        with:
+          version: 1.58.0
+      - run: buf breaking --against ".git#ref=origin/main"
+
+  generated-up-to-date:
+    # gen/ is committed, so it can drift from the .proto files. Regenerate and
+    # fail if the working tree changes.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - uses: bufbuild/buf-setup-action@v1
+        with:
+          version: 1.58.0
+      - run: make tools
+      - run: buf generate
+      - name: Check for uncommitted changes
+        run: |
+          if ! git diff --quiet -- gen; then
+            echo "gen/ is out of date, run 'make generate' and commit the result:"
+            git diff --stat -- gen
+            exit 1
+          fi
