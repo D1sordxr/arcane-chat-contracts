@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.proto linguist-language=protobuf
+
+gen/** linguist-generated=true
+buf.lock linguist-generated=true
+go.sum linguist-generated=true
