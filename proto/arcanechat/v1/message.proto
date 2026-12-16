@@ -1,14 +1,14 @@
 syntax = "proto3";
 
-package awesomechat.v1;
+package arcanechat.v1;
 
-import "awesomechat/v1/types.proto";
+import "arcanechat/v1/types.proto";
 import "buf/validate/validate.proto";
 import "google/api/annotations.proto";
 import "google/api/field_behavior.proto";
 import "google/protobuf/timestamp.proto";
 
-option go_package = "github.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1";
+option go_package = "github.com/D1sordxr/arcane-chat-contracts/gen/go/arcanechat/v1;arcanechatv1";
 
 service MessageService {
   rpc SendMessage(SendMessageRequest) returns (SendMessageResponse) {

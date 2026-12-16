@@ -2,9 +2,9 @@
 // versions:
 // - protoc-gen-go-grpc v1.5.1
 // - protoc             (unknown)
-// source: awesomechat/v1/chat.proto
+// source: arcanechat/v1/chat.proto
 
-package awesomechatv1
+package arcanechatv1
 
 import (
 	context "context"
@@ -19,9 +19,9 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	ChatService_CreateChat_FullMethodName       = "/awesomechat.v1.ChatService/CreateChat"
-	ChatService_AddMember_FullMethodName        = "/awesomechat.v1.ChatService/AddMember"
-	ChatService_ListChatPreviews_FullMethodName = "/awesomechat.v1.ChatService/ListChatPreviews"
+	ChatService_CreateChat_FullMethodName       = "/arcanechat.v1.ChatService/CreateChat"
+	ChatService_AddMember_FullMethodName        = "/arcanechat.v1.ChatService/AddMember"
+	ChatService_ListChatPreviews_FullMethodName = "/arcanechat.v1.ChatService/ListChatPreviews"
 )
 
 // ChatServiceClient is the client API for ChatService service.
@@ -174,7 +174,7 @@ func _ChatService_ListChatPreviews_Handler(srv interface{}, ctx context.Context,
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ChatService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "awesomechat.v1.ChatService",
+	ServiceName: "arcanechat.v1.ChatService",
 	HandlerType: (*ChatServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -191,5 +191,5 @@ var ChatService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "awesomechat/v1/chat.proto",
+	Metadata: "arcanechat/v1/chat.proto",
 }

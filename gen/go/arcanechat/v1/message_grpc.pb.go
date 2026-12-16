@@ -2,9 +2,9 @@
 // versions:
 // - protoc-gen-go-grpc v1.5.1
 // - protoc             (unknown)
-// source: awesomechat/v1/message.proto
+// source: arcanechat/v1/message.proto
 
-package awesomechatv1
+package arcanechatv1
 
 import (
 	context "context"
@@ -19,10 +19,10 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	MessageService_SendMessage_FullMethodName       = "/awesomechat.v1.MessageService/SendMessage"
-	MessageService_ListMessages_FullMethodName      = "/awesomechat.v1.MessageService/ListMessages"
-	MessageService_CreateVoiceUpload_FullMethodName = "/awesomechat.v1.MessageService/CreateVoiceUpload"
-	MessageService_SendVoiceMessage_FullMethodName  = "/awesomechat.v1.MessageService/SendVoiceMessage"
+	MessageService_SendMessage_FullMethodName       = "/arcanechat.v1.MessageService/SendMessage"
+	MessageService_ListMessages_FullMethodName      = "/arcanechat.v1.MessageService/ListMessages"
+	MessageService_CreateVoiceUpload_FullMethodName = "/arcanechat.v1.MessageService/CreateVoiceUpload"
+	MessageService_SendVoiceMessage_FullMethodName  = "/arcanechat.v1.MessageService/SendVoiceMessage"
 )
 
 // MessageServiceClient is the client API for MessageService service.
@@ -208,7 +208,7 @@ func _MessageService_SendVoiceMessage_Handler(srv interface{}, ctx context.Conte
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var MessageService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "awesomechat.v1.MessageService",
+	ServiceName: "arcanechat.v1.MessageService",
 	HandlerType: (*MessageServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -229,5 +229,5 @@ var MessageService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "awesomechat/v1/message.proto",
+	Metadata: "arcanechat/v1/message.proto",
 }

@@ -1,12 +1,12 @@
 syntax = "proto3";
 
-package awesomechat.v1;
+package arcanechat.v1;
 
 import "buf/validate/validate.proto";
 import "google/api/field_behavior.proto";
 import "google/protobuf/timestamp.proto";
 
-option go_package = "github.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1";
+option go_package = "github.com/D1sordxr/arcane-chat-contracts/gen/go/arcanechat/v1;arcanechatv1";
 
 enum MessageType {
   MESSAGE_TYPE_UNSPECIFIED = 0;

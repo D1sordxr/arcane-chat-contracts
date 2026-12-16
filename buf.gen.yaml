@@ -16,5 +16,5 @@ plugins:
     out: gen/openapi
     opt:
       - allow_merge=true
-      - merge_file_name=awesomechat
+      - merge_file_name=arcanechat
       - json_names_for_fields=true

@@ -1,4 +1,4 @@
-module github.com/D1sordxr/awesome-chat-proto
+module github.com/D1sordxr/arcane-chat-contracts
 
 go 1.27
 

@@ -2,9 +2,9 @@
 // versions:
 // 	protoc-gen-go v1.36.10
 // 	protoc        (unknown)
-// source: awesomechat/v1/chat.proto
+// source: arcanechat/v1/chat.proto
 
-package awesomechatv1
+package arcanechatv1
 
 import (
 	_ "buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go/buf/validate"
@@ -33,7 +33,7 @@ type CreateChatRequest struct {
 
 func (x *CreateChatRequest) Reset() {
 	*x = CreateChatRequest{}
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[0]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -45,7 +45,7 @@ func (x *CreateChatRequest) String() string {
 func (*CreateChatRequest) ProtoMessage() {}
 
 func (x *CreateChatRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[0]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -58,7 +58,7 @@ func (x *CreateChatRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateChatRequest.ProtoReflect.Descriptor instead.
 func (*CreateChatRequest) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_chat_proto_rawDescGZIP(), []int{0}
+	return file_arcanechat_v1_chat_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *CreateChatRequest) GetName() string {
@@ -84,7 +84,7 @@ type CreateChatResponse struct {
 
 func (x *CreateChatResponse) Reset() {
 	*x = CreateChatResponse{}
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[1]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -96,7 +96,7 @@ func (x *CreateChatResponse) String() string {
 func (*CreateChatResponse) ProtoMessage() {}
 
 func (x *CreateChatResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[1]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -109,7 +109,7 @@ func (x *CreateChatResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateChatResponse.ProtoReflect.Descriptor instead.
 func (*CreateChatResponse) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_chat_proto_rawDescGZIP(), []int{1}
+	return file_arcanechat_v1_chat_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *CreateChatResponse) GetChat() *ChatPreview {
@@ -129,7 +129,7 @@ type AddMemberRequest struct {
 
 func (x *AddMemberRequest) Reset() {
 	*x = AddMemberRequest{}
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[2]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -141,7 +141,7 @@ func (x *AddMemberRequest) String() string {
 func (*AddMemberRequest) ProtoMessage() {}
 
 func (x *AddMemberRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[2]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -154,7 +154,7 @@ func (x *AddMemberRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AddMemberRequest.ProtoReflect.Descriptor instead.
 func (*AddMemberRequest) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_chat_proto_rawDescGZIP(), []int{2}
+	return file_arcanechat_v1_chat_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *AddMemberRequest) GetChatId() string {
@@ -179,7 +179,7 @@ type AddMemberResponse struct {
 
 func (x *AddMemberResponse) Reset() {
 	*x = AddMemberResponse{}
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[3]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -191,7 +191,7 @@ func (x *AddMemberResponse) String() string {
 func (*AddMemberResponse) ProtoMessage() {}
 
 func (x *AddMemberResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[3]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -204,7 +204,7 @@ func (x *AddMemberResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AddMemberResponse.ProtoReflect.Descriptor instead.
 func (*AddMemberResponse) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_chat_proto_rawDescGZIP(), []int{3}
+	return file_arcanechat_v1_chat_proto_rawDescGZIP(), []int{3}
 }
 
 type ListChatPreviewsRequest struct {
@@ -216,7 +216,7 @@ type ListChatPreviewsRequest struct {
 
 func (x *ListChatPreviewsRequest) Reset() {
 	*x = ListChatPreviewsRequest{}
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[4]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -228,7 +228,7 @@ func (x *ListChatPreviewsRequest) String() string {
 func (*ListChatPreviewsRequest) ProtoMessage() {}
 
 func (x *ListChatPreviewsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[4]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -241,7 +241,7 @@ func (x *ListChatPreviewsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListChatPreviewsRequest.ProtoReflect.Descriptor instead.
 func (*ListChatPreviewsRequest) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_chat_proto_rawDescGZIP(), []int{4}
+	return file_arcanechat_v1_chat_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *ListChatPreviewsRequest) GetPage() *PageRequest {
@@ -261,7 +261,7 @@ type ListChatPreviewsResponse struct {
 
 func (x *ListChatPreviewsResponse) Reset() {
 	*x = ListChatPreviewsResponse{}
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[5]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -273,7 +273,7 @@ func (x *ListChatPreviewsResponse) String() string {
 func (*ListChatPreviewsResponse) ProtoMessage() {}
 
 func (x *ListChatPreviewsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_chat_proto_msgTypes[5]
+	mi := &file_arcanechat_v1_chat_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -286,7 +286,7 @@ func (x *ListChatPreviewsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListChatPreviewsResponse.ProtoReflect.Descriptor instead.
 func (*ListChatPreviewsResponse) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_chat_proto_rawDescGZIP(), []int{5}
+	return file_arcanechat_v1_chat_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *ListChatPreviewsResponse) GetChats() []*ChatPreview {
@@ -303,67 +303,67 @@ func (x *ListChatPreviewsResponse) GetPage() *PageResponse {
 	return nil
 }
 
-var File_awesomechat_v1_chat_proto protoreflect.FileDescriptor
+var File_arcanechat_v1_chat_proto protoreflect.FileDescriptor
 
-const file_awesomechat_v1_chat_proto_rawDesc = "" +
+const file_arcanechat_v1_chat_proto_rawDesc = "" +
 	"\n" +
-	"\x19awesomechat/v1/chat.proto\x12\x0eawesomechat.v1\x1a\x1aawesomechat/v1/types.proto\x1a\x1bbuf/validate/validate.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"h\n" +
+	"\x18arcanechat/v1/chat.proto\x12\rarcanechat.v1\x1a\x19arcanechat/v1/types.proto\x1a\x1bbuf/validate/validate.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"h\n" +
 	"\x11CreateChatRequest\x12!\n" +
 	"\x04name\x18\x01 \x01(\tB\r\xe0A\x02\xbaH\ar\x05\x10\x01\x18\x80\x01R\x04name\x120\n" +
 	"\n" +
-	"member_ids\x18\x02 \x03(\tB\x11\xbaH\x0e\x92\x01\v\x10d\x18\x01\"\x05r\x03\xb0\x01\x01R\tmemberIds\"J\n" +
-	"\x12CreateChatResponse\x124\n" +
-	"\x04chat\x18\x01 \x01(\v2\x1b.awesomechat.v1.ChatPreviewB\x03\xe0A\x02R\x04chat\"^\n" +
+	"member_ids\x18\x02 \x03(\tB\x11\xbaH\x0e\x92\x01\v\x10d\x18\x01\"\x05r\x03\xb0\x01\x01R\tmemberIds\"I\n" +
+	"\x12CreateChatResponse\x123\n" +
+	"\x04chat\x18\x01 \x01(\v2\x1a.arcanechat.v1.ChatPreviewB\x03\xe0A\x02R\x04chat\"^\n" +
 	"\x10AddMemberRequest\x12$\n" +
 	"\achat_id\x18\x01 \x01(\tB\v\xe0A\x02\xbaH\x05r\x03\xb0\x01\x01R\x06chatId\x12$\n" +
 	"\auser_id\x18\x02 \x01(\tB\v\xe0A\x02\xbaH\x05r\x03\xb0\x01\x01R\x06userId\"\x13\n" +
-	"\x11AddMemberResponse\"J\n" +
-	"\x17ListChatPreviewsRequest\x12/\n" +
-	"\x04page\x18\x01 \x01(\v2\x1b.awesomechat.v1.PageRequestR\x04page\"\x89\x01\n" +
-	"\x18ListChatPreviewsResponse\x126\n" +
-	"\x05chats\x18\x01 \x03(\v2\x1b.awesomechat.v1.ChatPreviewB\x03\xe0A\x02R\x05chats\x125\n" +
-	"\x04page\x18\x02 \x01(\v2\x1c.awesomechat.v1.PageResponseB\x03\xe0A\x02R\x04page2\xec\x02\n" +
-	"\vChatService\x12i\n" +
+	"\x11AddMemberResponse\"I\n" +
+	"\x17ListChatPreviewsRequest\x12.\n" +
+	"\x04page\x18\x01 \x01(\v2\x1a.arcanechat.v1.PageRequestR\x04page\"\x87\x01\n" +
+	"\x18ListChatPreviewsResponse\x125\n" +
+	"\x05chats\x18\x01 \x03(\v2\x1a.arcanechat.v1.ChatPreviewB\x03\xe0A\x02R\x05chats\x124\n" +
+	"\x04page\x18\x02 \x01(\v2\x1b.arcanechat.v1.PageResponseB\x03\xe0A\x02R\x04page2\xe6\x02\n" +
+	"\vChatService\x12g\n" +
 	"\n" +
-	"CreateChat\x12!.awesomechat.v1.CreateChatRequest\x1a\".awesomechat.v1.CreateChatResponse\"\x14\x82\xd3\xe4\x93\x02\x0e:\x01*\"\t/v1/chats\x12x\n" +
-	"\tAddMember\x12 .awesomechat.v1.AddMemberRequest\x1a!.awesomechat.v1.AddMemberResponse\"&\x82\xd3\xe4\x93\x02 :\x01*\"\x1b/v1/chats/{chat_id}/members\x12x\n" +
-	"\x10ListChatPreviews\x12'.awesomechat.v1.ListChatPreviewsRequest\x1a(.awesomechat.v1.ListChatPreviewsResponse\"\x11\x82\xd3\xe4\x93\x02\v\x12\t/v1/chatsBLZJgithub.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1b\x06proto3"
+	"CreateChat\x12 .arcanechat.v1.CreateChatRequest\x1a!.arcanechat.v1.CreateChatResponse\"\x14\x82\xd3\xe4\x93\x02\x0e:\x01*\"\t/v1/chats\x12v\n" +
+	"\tAddMember\x12\x1f.arcanechat.v1.AddMemberRequest\x1a .arcanechat.v1.AddMemberResponse\"&\x82\xd3\xe4\x93\x02 :\x01*\"\x1b/v1/chats/{chat_id}/members\x12v\n" +
+	"\x10ListChatPreviews\x12&.arcanechat.v1.ListChatPreviewsRequest\x1a'.arcanechat.v1.ListChatPreviewsResponse\"\x11\x82\xd3\xe4\x93\x02\v\x12\t/v1/chatsBMZKgithub.com/D1sordxr/arcane-chat-contracts/gen/go/arcanechat/v1;arcanechatv1b\x06proto3"
 
 var (
-	file_awesomechat_v1_chat_proto_rawDescOnce sync.Once
-	file_awesomechat_v1_chat_proto_rawDescData []byte
+	file_arcanechat_v1_chat_proto_rawDescOnce sync.Once
+	file_arcanechat_v1_chat_proto_rawDescData []byte
 )
 
-func file_awesomechat_v1_chat_proto_rawDescGZIP() []byte {
-	file_awesomechat_v1_chat_proto_rawDescOnce.Do(func() {
-		file_awesomechat_v1_chat_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_awesomechat_v1_chat_proto_rawDesc), len(file_awesomechat_v1_chat_proto_rawDesc)))
+func file_arcanechat_v1_chat_proto_rawDescGZIP() []byte {
+	file_arcanechat_v1_chat_proto_rawDescOnce.Do(func() {
+		file_arcanechat_v1_chat_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_arcanechat_v1_chat_proto_rawDesc), len(file_arcanechat_v1_chat_proto_rawDesc)))
 	})
-	return file_awesomechat_v1_chat_proto_rawDescData
+	return file_arcanechat_v1_chat_proto_rawDescData
 }
 
-var file_awesomechat_v1_chat_proto_msgTypes = make([]protoimpl.MessageInfo, 6)
-var file_awesomechat_v1_chat_proto_goTypes = []any{
-	(*CreateChatRequest)(nil),        // 0: awesomechat.v1.CreateChatRequest
-	(*CreateChatResponse)(nil),       // 1: awesomechat.v1.CreateChatResponse
-	(*AddMemberRequest)(nil),         // 2: awesomechat.v1.AddMemberRequest
-	(*AddMemberResponse)(nil),        // 3: awesomechat.v1.AddMemberResponse
-	(*ListChatPreviewsRequest)(nil),  // 4: awesomechat.v1.ListChatPreviewsRequest
-	(*ListChatPreviewsResponse)(nil), // 5: awesomechat.v1.ListChatPreviewsResponse
-	(*ChatPreview)(nil),              // 6: awesomechat.v1.ChatPreview
-	(*PageRequest)(nil),              // 7: awesomechat.v1.PageRequest
-	(*PageResponse)(nil),             // 8: awesomechat.v1.PageResponse
+var file_arcanechat_v1_chat_proto_msgTypes = make([]protoimpl.MessageInfo, 6)
+var file_arcanechat_v1_chat_proto_goTypes = []any{
+	(*CreateChatRequest)(nil),        // 0: arcanechat.v1.CreateChatRequest
+	(*CreateChatResponse)(nil),       // 1: arcanechat.v1.CreateChatResponse
+	(*AddMemberRequest)(nil),         // 2: arcanechat.v1.AddMemberRequest
+	(*AddMemberResponse)(nil),        // 3: arcanechat.v1.AddMemberResponse
+	(*ListChatPreviewsRequest)(nil),  // 4: arcanechat.v1.ListChatPreviewsRequest
+	(*ListChatPreviewsResponse)(nil), // 5: arcanechat.v1.ListChatPreviewsResponse
+	(*ChatPreview)(nil),              // 6: arcanechat.v1.ChatPreview
+	(*PageRequest)(nil),              // 7: arcanechat.v1.PageRequest
+	(*PageResponse)(nil),             // 8: arcanechat.v1.PageResponse
 }
-var file_awesomechat_v1_chat_proto_depIdxs = []int32{
-	6, // 0: awesomechat.v1.CreateChatResponse.chat:type_name -> awesomechat.v1.ChatPreview
-	7, // 1: awesomechat.v1.ListChatPreviewsRequest.page:type_name -> awesomechat.v1.PageRequest
-	6, // 2: awesomechat.v1.ListChatPreviewsResponse.chats:type_name -> awesomechat.v1.ChatPreview
-	8, // 3: awesomechat.v1.ListChatPreviewsResponse.page:type_name -> awesomechat.v1.PageResponse
-	0, // 4: awesomechat.v1.ChatService.CreateChat:input_type -> awesomechat.v1.CreateChatRequest
-	2, // 5: awesomechat.v1.ChatService.AddMember:input_type -> awesomechat.v1.AddMemberRequest
-	4, // 6: awesomechat.v1.ChatService.ListChatPreviews:input_type -> awesomechat.v1.ListChatPreviewsRequest
-	1, // 7: awesomechat.v1.ChatService.CreateChat:output_type -> awesomechat.v1.CreateChatResponse
-	3, // 8: awesomechat.v1.ChatService.AddMember:output_type -> awesomechat.v1.AddMemberResponse
-	5, // 9: awesomechat.v1.ChatService.ListChatPreviews:output_type -> awesomechat.v1.ListChatPreviewsResponse
+var file_arcanechat_v1_chat_proto_depIdxs = []int32{
+	6, // 0: arcanechat.v1.CreateChatResponse.chat:type_name -> arcanechat.v1.ChatPreview
+	7, // 1: arcanechat.v1.ListChatPreviewsRequest.page:type_name -> arcanechat.v1.PageRequest
+	6, // 2: arcanechat.v1.ListChatPreviewsResponse.chats:type_name -> arcanechat.v1.ChatPreview
+	8, // 3: arcanechat.v1.ListChatPreviewsResponse.page:type_name -> arcanechat.v1.PageResponse
+	0, // 4: arcanechat.v1.ChatService.CreateChat:input_type -> arcanechat.v1.CreateChatRequest
+	2, // 5: arcanechat.v1.ChatService.AddMember:input_type -> arcanechat.v1.AddMemberRequest
+	4, // 6: arcanechat.v1.ChatService.ListChatPreviews:input_type -> arcanechat.v1.ListChatPreviewsRequest
+	1, // 7: arcanechat.v1.ChatService.CreateChat:output_type -> arcanechat.v1.CreateChatResponse
+	3, // 8: arcanechat.v1.ChatService.AddMember:output_type -> arcanechat.v1.AddMemberResponse
+	5, // 9: arcanechat.v1.ChatService.ListChatPreviews:output_type -> arcanechat.v1.ListChatPreviewsResponse
 	7, // [7:10] is the sub-list for method output_type
 	4, // [4:7] is the sub-list for method input_type
 	4, // [4:4] is the sub-list for extension type_name
@@ -371,27 +371,27 @@ var file_awesomechat_v1_chat_proto_depIdxs = []int32{
 	0, // [0:4] is the sub-list for field type_name
 }
 
-func init() { file_awesomechat_v1_chat_proto_init() }
-func file_awesomechat_v1_chat_proto_init() {
-	if File_awesomechat_v1_chat_proto != nil {
+func init() { file_arcanechat_v1_chat_proto_init() }
+func file_arcanechat_v1_chat_proto_init() {
+	if File_arcanechat_v1_chat_proto != nil {
 		return
 	}
-	file_awesomechat_v1_types_proto_init()
+	file_arcanechat_v1_types_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_awesomechat_v1_chat_proto_rawDesc), len(file_awesomechat_v1_chat_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_arcanechat_v1_chat_proto_rawDesc), len(file_arcanechat_v1_chat_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   6,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_awesomechat_v1_chat_proto_goTypes,
-		DependencyIndexes: file_awesomechat_v1_chat_proto_depIdxs,
-		MessageInfos:      file_awesomechat_v1_chat_proto_msgTypes,
+		GoTypes:           file_arcanechat_v1_chat_proto_goTypes,
+		DependencyIndexes: file_arcanechat_v1_chat_proto_depIdxs,
+		MessageInfos:      file_arcanechat_v1_chat_proto_msgTypes,
 	}.Build()
-	File_awesomechat_v1_chat_proto = out.File
-	file_awesomechat_v1_chat_proto_goTypes = nil
-	file_awesomechat_v1_chat_proto_depIdxs = nil
+	File_arcanechat_v1_chat_proto = out.File
+	file_arcanechat_v1_chat_proto_goTypes = nil
+	file_arcanechat_v1_chat_proto_depIdxs = nil
 }

@@ -2,9 +2,9 @@
 // versions:
 // - protoc-gen-go-grpc v1.5.1
 // - protoc             (unknown)
-// source: awesomechat/v1/user.proto
+// source: arcanechat/v1/user.proto
 
-package awesomechatv1
+package arcanechatv1
 
 import (
 	context "context"
@@ -19,12 +19,12 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	UserService_Register_FullMethodName        = "/awesomechat.v1.UserService/Register"
-	UserService_Login_FullMethodName           = "/awesomechat.v1.UserService/Login"
-	UserService_Logout_FullMethodName          = "/awesomechat.v1.UserService/Logout"
-	UserService_GetCurrentUser_FullMethodName  = "/awesomechat.v1.UserService/GetCurrentUser"
-	UserService_ListUsers_FullMethodName       = "/awesomechat.v1.UserService/ListUsers"
-	UserService_ListUserChatIds_FullMethodName = "/awesomechat.v1.UserService/ListUserChatIds"
+	UserService_Register_FullMethodName        = "/arcanechat.v1.UserService/Register"
+	UserService_Login_FullMethodName           = "/arcanechat.v1.UserService/Login"
+	UserService_Logout_FullMethodName          = "/arcanechat.v1.UserService/Logout"
+	UserService_GetCurrentUser_FullMethodName  = "/arcanechat.v1.UserService/GetCurrentUser"
+	UserService_ListUsers_FullMethodName       = "/arcanechat.v1.UserService/ListUsers"
+	UserService_ListUserChatIds_FullMethodName = "/arcanechat.v1.UserService/ListUserChatIds"
 )
 
 // UserServiceClient is the client API for UserService service.
@@ -276,7 +276,7 @@ func _UserService_ListUserChatIds_Handler(srv interface{}, ctx context.Context, 
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var UserService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "awesomechat.v1.UserService",
+	ServiceName: "arcanechat.v1.UserService",
 	HandlerType: (*UserServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -305,5 +305,5 @@ var UserService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "awesomechat/v1/user.proto",
+	Metadata: "arcanechat/v1/user.proto",
 }

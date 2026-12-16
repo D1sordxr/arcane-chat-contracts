@@ -1,17 +1,17 @@
-# Awesome Chat Proto
+# Arcane Chat Contracts
 
-> Centralized gRPC & gRPC-Gateway contract repository for the [Awesome Chat](https://github.com/D1sordxr/awesome-chat-backend) ecosystem.
+> Centralized gRPC & gRPC-Gateway contract repository for the [Arcane Chat](https://github.com/D1sordxr/arcane-chat-backend) ecosystem.
 
-[![Buf Lint & Breaking Check](https://github.com/D1sordxr/awesome-chat-proto/actions/workflows/buf.yml/badge.svg)](https://github.com/D1sordxr/awesome-chat-proto/actions)
+[![Buf Lint & Breaking Check](https://github.com/D1sordxr/arcane-chat-contracts/actions/workflows/buf.yml/badge.svg)](https://github.com/D1sordxr/arcane-chat-contracts/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Overview
 
-This repository defines the single source of truth for the Awesome Chat API. It uses **Protocol Buffers** to generate:
+This repository defines the single source of truth for the Arcane Chat API. It uses **Protocol Buffers** to generate:
 - **Go** gRPC server stubs and `grpc-gateway` HTTP handlers.
 - **OpenAPI v2** specification (`swagger.json`) for frontend client generation.
 
-**Consumers:** [Backend](https://github.com/D1sordxr/awesome-chat-backend) | [Frontend](https://github.com/D1sordxr/awesome-chat-frontend)
+**Consumers:** [Backend](https://github.com/D1sordxr/arcane-chat-backend) | [Frontend](https://github.com/D1sordxr/arcane-chat-frontend)
 
 ## API Surface
 
@@ -55,4 +55,4 @@ This repository defines the single source of truth for the Awesome Chat API. It 
 Pull the pre-generated Go module directly:
 
 ```go
-import awesomechatv1 "github.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1"
+import arcanechatv1 "github.com/D1sordxr/arcane-chat-contracts/gen/go/arcanechat/v1"

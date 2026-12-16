@@ -2,9 +2,9 @@
 // versions:
 // 	protoc-gen-go v1.36.10
 // 	protoc        (unknown)
-// source: awesomechat/v1/types.proto
+// source: arcanechat/v1/types.proto
 
-package awesomechatv1
+package arcanechatv1
 
 import (
 	_ "buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go/buf/validate"
@@ -63,11 +63,11 @@ func (x MessageType) String() string {
 }
 
 func (MessageType) Descriptor() protoreflect.EnumDescriptor {
-	return file_awesomechat_v1_types_proto_enumTypes[0].Descriptor()
+	return file_arcanechat_v1_types_proto_enumTypes[0].Descriptor()
 }
 
 func (MessageType) Type() protoreflect.EnumType {
-	return &file_awesomechat_v1_types_proto_enumTypes[0]
+	return &file_arcanechat_v1_types_proto_enumTypes[0]
 }
 
 func (x MessageType) Number() protoreflect.EnumNumber {
@@ -76,7 +76,7 @@ func (x MessageType) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use MessageType.Descriptor instead.
 func (MessageType) EnumDescriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{0}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{0}
 }
 
 type User struct {
@@ -91,7 +91,7 @@ type User struct {
 
 func (x *User) Reset() {
 	*x = User{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[0]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -103,7 +103,7 @@ func (x *User) String() string {
 func (*User) ProtoMessage() {}
 
 func (x *User) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[0]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -116,7 +116,7 @@ func (x *User) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use User.ProtoReflect.Descriptor instead.
 func (*User) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{0}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *User) GetUserId() string {
@@ -158,7 +158,7 @@ type Participant struct {
 
 func (x *Participant) Reset() {
 	*x = Participant{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[1]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -170,7 +170,7 @@ func (x *Participant) String() string {
 func (*Participant) ProtoMessage() {}
 
 func (x *Participant) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[1]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -183,7 +183,7 @@ func (x *Participant) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Participant.ProtoReflect.Descriptor instead.
 func (*Participant) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{1}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *Participant) GetUserId() string {
@@ -218,7 +218,7 @@ type Voice struct {
 
 func (x *Voice) Reset() {
 	*x = Voice{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[2]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -230,7 +230,7 @@ func (x *Voice) String() string {
 func (*Voice) ProtoMessage() {}
 
 func (x *Voice) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[2]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -243,7 +243,7 @@ func (x *Voice) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Voice.ProtoReflect.Descriptor instead.
 func (*Voice) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{2}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *Voice) GetObjectKey() string {
@@ -272,7 +272,7 @@ type Message struct {
 	MessageId     int64                  `protobuf:"varint,1,opt,name=message_id,json=messageId,proto3" json:"message_id,omitempty"`
 	ChatId        string                 `protobuf:"bytes,2,opt,name=chat_id,json=chatId,proto3" json:"chat_id,omitempty"`
 	SenderId      string                 `protobuf:"bytes,3,opt,name=sender_id,json=senderId,proto3" json:"sender_id,omitempty"`
-	Type          MessageType            `protobuf:"varint,4,opt,name=type,proto3,enum=awesomechat.v1.MessageType" json:"type,omitempty"`
+	Type          MessageType            `protobuf:"varint,4,opt,name=type,proto3,enum=arcanechat.v1.MessageType" json:"type,omitempty"`
 	Content       string                 `protobuf:"bytes,5,opt,name=content,proto3" json:"content,omitempty"`
 	Voice         *Voice                 `protobuf:"bytes,6,opt,name=voice,proto3" json:"voice,omitempty"`
 	IsEdited      bool                   `protobuf:"varint,7,opt,name=is_edited,json=isEdited,proto3" json:"is_edited,omitempty"`
@@ -283,7 +283,7 @@ type Message struct {
 
 func (x *Message) Reset() {
 	*x = Message{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[3]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -295,7 +295,7 @@ func (x *Message) String() string {
 func (*Message) ProtoMessage() {}
 
 func (x *Message) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[3]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -308,7 +308,7 @@ func (x *Message) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Message.ProtoReflect.Descriptor instead.
 func (*Message) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{3}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *Message) GetMessageId() int64 {
@@ -381,7 +381,7 @@ type ChatPreview struct {
 
 func (x *ChatPreview) Reset() {
 	*x = ChatPreview{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[4]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -393,7 +393,7 @@ func (x *ChatPreview) String() string {
 func (*ChatPreview) ProtoMessage() {}
 
 func (x *ChatPreview) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[4]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -406,7 +406,7 @@ func (x *ChatPreview) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ChatPreview.ProtoReflect.Descriptor instead.
 func (*ChatPreview) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{4}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *ChatPreview) GetChatId() string {
@@ -461,7 +461,7 @@ type PageRequest struct {
 
 func (x *PageRequest) Reset() {
 	*x = PageRequest{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[5]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -473,7 +473,7 @@ func (x *PageRequest) String() string {
 func (*PageRequest) ProtoMessage() {}
 
 func (x *PageRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[5]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -486,7 +486,7 @@ func (x *PageRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PageRequest.ProtoReflect.Descriptor instead.
 func (*PageRequest) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{5}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *PageRequest) GetLimit() int32 {
@@ -514,7 +514,7 @@ type PageResponse struct {
 
 func (x *PageResponse) Reset() {
 	*x = PageResponse{}
-	mi := &file_awesomechat_v1_types_proto_msgTypes[6]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -526,7 +526,7 @@ func (x *PageResponse) String() string {
 func (*PageResponse) ProtoMessage() {}
 
 func (x *PageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_awesomechat_v1_types_proto_msgTypes[6]
+	mi := &file_arcanechat_v1_types_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -539,7 +539,7 @@ func (x *PageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PageResponse.ProtoReflect.Descriptor instead.
 func (*PageResponse) Descriptor() ([]byte, []int) {
-	return file_awesomechat_v1_types_proto_rawDescGZIP(), []int{6}
+	return file_arcanechat_v1_types_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *PageResponse) GetCount() int32 {
@@ -563,11 +563,11 @@ func (x *PageResponse) GetHasMore() bool {
 	return false
 }
 
-var File_awesomechat_v1_types_proto protoreflect.FileDescriptor
+var File_arcanechat_v1_types_proto protoreflect.FileDescriptor
 
-const file_awesomechat_v1_types_proto_rawDesc = "" +
+const file_arcanechat_v1_types_proto_rawDesc = "" +
 	"\n" +
-	"\x1aawesomechat/v1/types.proto\x12\x0eawesomechat.v1\x1a\x1bbuf/validate/validate.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\xa0\x01\n" +
+	"\x19arcanechat/v1/types.proto\x12\rarcanechat.v1\x1a\x1bbuf/validate/validate.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\xa0\x01\n" +
 	"\x04User\x12\x1c\n" +
 	"\auser_id\x18\x01 \x01(\tB\x03\xe0A\x02R\x06userId\x12\x1f\n" +
 	"\busername\x18\x02 \x01(\tB\x03\xe0A\x02R\busername\x12\x19\n" +
@@ -583,26 +583,26 @@ const file_awesomechat_v1_types_proto_rawDesc = "" +
 	"\n" +
 	"object_key\x18\x01 \x01(\tB\x03\xe0A\x02R\tobjectKey\x12.\n" +
 	"\x10duration_seconds\x18\x02 \x01(\x05B\x03\xe0A\x02R\x0fdurationSeconds\x12\x1a\n" +
-	"\bwaveform\x18\x03 \x01(\fR\bwaveform\"\xcc\x02\n" +
+	"\bwaveform\x18\x03 \x01(\fR\bwaveform\"\xca\x02\n" +
 	"\aMessage\x12\"\n" +
 	"\n" +
 	"message_id\x18\x01 \x01(\x03B\x03\xe0A\x02R\tmessageId\x12\x1c\n" +
 	"\achat_id\x18\x02 \x01(\tB\x03\xe0A\x02R\x06chatId\x12 \n" +
-	"\tsender_id\x18\x03 \x01(\tB\x03\xe0A\x02R\bsenderId\x124\n" +
-	"\x04type\x18\x04 \x01(\x0e2\x1b.awesomechat.v1.MessageTypeB\x03\xe0A\x02R\x04type\x12\x18\n" +
-	"\acontent\x18\x05 \x01(\tR\acontent\x12+\n" +
-	"\x05voice\x18\x06 \x01(\v2\x15.awesomechat.v1.VoiceR\x05voice\x12 \n" +
+	"\tsender_id\x18\x03 \x01(\tB\x03\xe0A\x02R\bsenderId\x123\n" +
+	"\x04type\x18\x04 \x01(\x0e2\x1a.arcanechat.v1.MessageTypeB\x03\xe0A\x02R\x04type\x12\x18\n" +
+	"\acontent\x18\x05 \x01(\tR\acontent\x12*\n" +
+	"\x05voice\x18\x06 \x01(\v2\x14.arcanechat.v1.VoiceR\x05voice\x12 \n" +
 	"\tis_edited\x18\a \x01(\bB\x03\xe0A\x02R\bisEdited\x12>\n" +
 	"\n" +
-	"created_at\x18\b \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\tcreatedAt\"\x8d\x02\n" +
+	"created_at\x18\b \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\tcreatedAt\"\x8b\x02\n" +
 	"\vChatPreview\x12\x1c\n" +
 	"\achat_id\x18\x01 \x01(\tB\x03\xe0A\x02R\x06chatId\x12\x17\n" +
-	"\x04name\x18\x02 \x01(\tB\x03\xe0A\x02R\x04name\x12:\n" +
-	"\flast_message\x18\x03 \x01(\v2\x17.awesomechat.v1.MessageR\vlastMessage\x12&\n" +
+	"\x04name\x18\x02 \x01(\tB\x03\xe0A\x02R\x04name\x129\n" +
+	"\flast_message\x18\x03 \x01(\v2\x16.arcanechat.v1.MessageR\vlastMessage\x12&\n" +
 	"\funread_count\x18\x04 \x01(\x05B\x03\xe0A\x02R\vunreadCount\x12\x1d\n" +
 	"\n" +
-	"avatar_url\x18\x05 \x01(\tR\tavatarUrl\x12D\n" +
-	"\fparticipants\x18\x06 \x03(\v2\x1b.awesomechat.v1.ParticipantB\x03\xe0A\x02R\fparticipants\"R\n" +
+	"avatar_url\x18\x05 \x01(\tR\tavatarUrl\x12C\n" +
+	"\fparticipants\x18\x06 \x03(\v2\x1a.arcanechat.v1.ParticipantB\x03\xe0A\x02R\fparticipants\"R\n" +
 	"\vPageRequest\x12\"\n" +
 	"\x05limit\x18\x01 \x01(\x05B\f\xbaH\t\xd8\x01\x01\x1a\x04\x18d(\x01R\x05limit\x12\x1f\n" +
 	"\x06cursor\x18\x02 \x01(\x03B\a\xbaH\x04\"\x02(\x00R\x06cursor\"o\n" +
@@ -616,40 +616,40 @@ const file_awesomechat_v1_types_proto_rawDesc = "" +
 	"\x11MESSAGE_TYPE_TEXT\x10\x01\x12\x16\n" +
 	"\x12MESSAGE_TYPE_VOICE\x10\x02\x12\x16\n" +
 	"\x12MESSAGE_TYPE_VIDEO\x10\x03\x12\x15\n" +
-	"\x11MESSAGE_TYPE_FILE\x10\x04BLZJgithub.com/D1sordxr/awesome-chat-proto/gen/go/awesomechat/v1;awesomechatv1b\x06proto3"
+	"\x11MESSAGE_TYPE_FILE\x10\x04BMZKgithub.com/D1sordxr/arcane-chat-contracts/gen/go/arcanechat/v1;arcanechatv1b\x06proto3"
 
 var (
-	file_awesomechat_v1_types_proto_rawDescOnce sync.Once
-	file_awesomechat_v1_types_proto_rawDescData []byte
+	file_arcanechat_v1_types_proto_rawDescOnce sync.Once
+	file_arcanechat_v1_types_proto_rawDescData []byte
 )
 
-func file_awesomechat_v1_types_proto_rawDescGZIP() []byte {
-	file_awesomechat_v1_types_proto_rawDescOnce.Do(func() {
-		file_awesomechat_v1_types_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_awesomechat_v1_types_proto_rawDesc), len(file_awesomechat_v1_types_proto_rawDesc)))
+func file_arcanechat_v1_types_proto_rawDescGZIP() []byte {
+	file_arcanechat_v1_types_proto_rawDescOnce.Do(func() {
+		file_arcanechat_v1_types_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_arcanechat_v1_types_proto_rawDesc), len(file_arcanechat_v1_types_proto_rawDesc)))
 	})
-	return file_awesomechat_v1_types_proto_rawDescData
+	return file_arcanechat_v1_types_proto_rawDescData
 }
 
-var file_awesomechat_v1_types_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_awesomechat_v1_types_proto_msgTypes = make([]protoimpl.MessageInfo, 7)
-var file_awesomechat_v1_types_proto_goTypes = []any{
-	(MessageType)(0),              // 0: awesomechat.v1.MessageType
-	(*User)(nil),                  // 1: awesomechat.v1.User
-	(*Participant)(nil),           // 2: awesomechat.v1.Participant
-	(*Voice)(nil),                 // 3: awesomechat.v1.Voice
-	(*Message)(nil),               // 4: awesomechat.v1.Message
-	(*ChatPreview)(nil),           // 5: awesomechat.v1.ChatPreview
-	(*PageRequest)(nil),           // 6: awesomechat.v1.PageRequest
-	(*PageResponse)(nil),          // 7: awesomechat.v1.PageResponse
+var file_arcanechat_v1_types_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_arcanechat_v1_types_proto_msgTypes = make([]protoimpl.MessageInfo, 7)
+var file_arcanechat_v1_types_proto_goTypes = []any{
+	(MessageType)(0),              // 0: arcanechat.v1.MessageType
+	(*User)(nil),                  // 1: arcanechat.v1.User
+	(*Participant)(nil),           // 2: arcanechat.v1.Participant
+	(*Voice)(nil),                 // 3: arcanechat.v1.Voice
+	(*Message)(nil),               // 4: arcanechat.v1.Message
+	(*ChatPreview)(nil),           // 5: arcanechat.v1.ChatPreview
+	(*PageRequest)(nil),           // 6: arcanechat.v1.PageRequest
+	(*PageResponse)(nil),          // 7: arcanechat.v1.PageResponse
 	(*timestamppb.Timestamp)(nil), // 8: google.protobuf.Timestamp
 }
-var file_awesomechat_v1_types_proto_depIdxs = []int32{
-	8, // 0: awesomechat.v1.User.created_at:type_name -> google.protobuf.Timestamp
-	0, // 1: awesomechat.v1.Message.type:type_name -> awesomechat.v1.MessageType
-	3, // 2: awesomechat.v1.Message.voice:type_name -> awesomechat.v1.Voice
-	8, // 3: awesomechat.v1.Message.created_at:type_name -> google.protobuf.Timestamp
-	4, // 4: awesomechat.v1.ChatPreview.last_message:type_name -> awesomechat.v1.Message
-	2, // 5: awesomechat.v1.ChatPreview.participants:type_name -> awesomechat.v1.Participant
+var file_arcanechat_v1_types_proto_depIdxs = []int32{
+	8, // 0: arcanechat.v1.User.created_at:type_name -> google.protobuf.Timestamp
+	0, // 1: arcanechat.v1.Message.type:type_name -> arcanechat.v1.MessageType
+	3, // 2: arcanechat.v1.Message.voice:type_name -> arcanechat.v1.Voice
+	8, // 3: arcanechat.v1.Message.created_at:type_name -> google.protobuf.Timestamp
+	4, // 4: arcanechat.v1.ChatPreview.last_message:type_name -> arcanechat.v1.Message
+	2, // 5: arcanechat.v1.ChatPreview.participants:type_name -> arcanechat.v1.Participant
 	6, // [6:6] is the sub-list for method output_type
 	6, // [6:6] is the sub-list for method input_type
 	6, // [6:6] is the sub-list for extension type_name
@@ -657,27 +657,27 @@ var file_awesomechat_v1_types_proto_depIdxs = []int32{
 	0, // [0:6] is the sub-list for field type_name
 }
 
-func init() { file_awesomechat_v1_types_proto_init() }
-func file_awesomechat_v1_types_proto_init() {
-	if File_awesomechat_v1_types_proto != nil {
+func init() { file_arcanechat_v1_types_proto_init() }
+func file_arcanechat_v1_types_proto_init() {
+	if File_arcanechat_v1_types_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_awesomechat_v1_types_proto_rawDesc), len(file_awesomechat_v1_types_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_arcanechat_v1_types_proto_rawDesc), len(file_arcanechat_v1_types_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   7,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_awesomechat_v1_types_proto_goTypes,
-		DependencyIndexes: file_awesomechat_v1_types_proto_depIdxs,
-		EnumInfos:         file_awesomechat_v1_types_proto_enumTypes,
-		MessageInfos:      file_awesomechat_v1_types_proto_msgTypes,
+		GoTypes:           file_arcanechat_v1_types_proto_goTypes,
+		DependencyIndexes: file_arcanechat_v1_types_proto_depIdxs,
+		EnumInfos:         file_arcanechat_v1_types_proto_enumTypes,
+		MessageInfos:      file_arcanechat_v1_types_proto_msgTypes,
 	}.Build()
-	File_awesomechat_v1_types_proto = out.File
-	file_awesomechat_v1_types_proto_goTypes = nil
-	file_awesomechat_v1_types_proto_depIdxs = nil
+	File_arcanechat_v1_types_proto = out.File
+	file_arcanechat_v1_types_proto_goTypes = nil
+	file_arcanechat_v1_types_proto_depIdxs = nil
 }
