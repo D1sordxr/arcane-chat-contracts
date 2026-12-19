@@ -60,8 +60,8 @@ jobs:
       - run: buf generate
       - name: Check for uncommitted changes
         run: |
-          if ! git diff --quiet -- gen; then
+          if [ -n "$(git status --porcelain -- gen)" ]; then
             echo "gen/ is out of date, run 'make generate' and commit the result:"
-            git diff --stat -- gen
+            git status --short -- gen
             exit 1
           fi
